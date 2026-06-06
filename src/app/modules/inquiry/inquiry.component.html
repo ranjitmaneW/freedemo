@@ -1,0 +1,106 @@
+<div class="inquiry-wrapper">
+  <div class="inquiry-card">
+
+    <h2>Fill Your Details</h2>
+    <p class="subtitle">
+      We'll get back to you within 24 hours
+    </p>
+
+    <form (ngSubmit)="submit()">
+
+      <div class="form-row">
+        <div class="form-group">
+          <label>Full Name</label>
+          <input
+            type="text"
+            [(ngModel)]="inquiryForm.name"
+            name="name"
+            placeholder="Enter your full name"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label>Mobile Number</label>
+          <input
+            type="tel"
+            [(ngModel)]="inquiryForm.phone"
+            name="phone"
+            placeholder="Enter 10-digit mobile number"
+            required
+          />
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label>Email Address</label>
+          <input
+            type="email"
+            placeholder="Enter your email address"
+          />
+        </div>
+
+        <div class="form-group">
+          <label>Qualification</label>
+          <select>
+            <option value="">Select your qualification</option>
+            <option>BE / BTech</option>
+            <option>BSc / BCA</option>
+            <option>MCA / MSc</option>
+            <option>Diploma</option>
+            <option>Other</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label>Passing Year</label>
+          <select>
+            <option value="">Select pass out year</option>
+            <option *ngFor="let year of [2026,2025,2024,2023,2022,2021,2020]">
+              {{ year }}
+            </option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Course Interest</label>
+          <select
+            [(ngModel)]="inquiryForm.course"
+            name="course"
+            required
+          >
+            <option value="">Select a course</option>
+            <option>Java Full Stack</option>
+            <option>Python Full Stack</option>
+            <option>MERN Stack</option>
+            <option>.NET Full Stack</option>
+            <option>Data Science</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Message</label>
+        <textarea
+          rows="3"
+          placeholder="Tell us about your requirements or questions..."
+        ></textarea>
+      </div>
+
+      <button type="submit" class="submit-btn">
+        Submit Inquiry
+      </button>
+
+      <!-- ✅ SUCCESS MESSAGE -->
+      <div *ngIf="generatedLeadId" class="success-box">
+        ✅ Inquiry Submitted Successfully <br />
+        <strong>Lead ID:</strong> {{ generatedLeadId }}
+      </div>
+
+    </form>
+
+  </div>
+</div>

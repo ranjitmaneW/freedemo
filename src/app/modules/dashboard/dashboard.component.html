@@ -1,0 +1,43 @@
+<div class="dashboard-container">
+
+  <h2 class="page-title">CRM Dashboard</h2>
+
+  <!-- ================= STATS CARDS ================= -->
+  <div class="stats-grid">
+
+    <div class="stat-card inquiry">
+      <h3>Total Inquiries</h3>
+      <p>{{ totalInquiries }}</p>
+    </div>
+
+    <div class="stat-card lead">
+      <h3>Total Leads</h3>
+      <p>{{ totalLeads }}</p>
+    </div>
+
+    <div class="stat-card admission">
+      <h3>Total Admissions</h3>
+      <p>{{ totalAdmissions }}</p>
+    </div>
+
+  </div>
+
+  <!-- ================= QUICK ACTIONS ================= -->
+  <div class="quick-actions">
+
+    <button routerLink="/inquiry">➕ Add Inquiry</button>
+    <button routerLink="/lead">📋 View Leads</button>
+    <button routerLink="/followup">📞 Follow Ups</button>
+    <button routerLink="/admission">🎓 Admissions</button>
+
+  </div>
+
+  <!-- ================= EMBED INQUIRY FORM ================= -->
+  <div class="dashboard-form">
+    <h3>New Inquiry</h3>
+
+    <!-- REUSE SAME CRM INQUIRY FORM -->
+    <app-inquiry></app-inquiry>
+  </div>
+
+</div>

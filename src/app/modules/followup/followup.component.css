@@ -1,0 +1,95 @@
+/* Ensure sidebar layout does not break form */
+.followup-wrapper {
+  width: 100%;
+  padding: 30px;
+  box-sizing: border-box;
+}
+
+/* Card UI */
+.followup-card {
+  max-width: 720px;
+  margin: 0 auto;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
+}
+
+/* Heading */
+.followup-card h3 {
+  text-align: center;
+  font-size: 24px;
+  color: #0d47a1;
+  margin-bottom: 30px;
+  border-bottom: 2px solid #e3f2fd;
+  padding-bottom: 10px;
+}
+
+/* Grid */
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+/* Full width */
+.full-width {
+  grid-column: span 2;
+}
+
+/* Label */
+.form-group label {
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+/* Inputs */
+.form-group select,
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background: #f9f9f9;
+}
+
+/* Focus */
+.form-group select:focus,
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #0d47a1;
+  background: #ffffff;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(13, 71, 161, 0.2);
+}
+
+/* Button */
+.save-btn {
+  width: 100%;
+  margin-top: 30px;
+  padding: 14px;
+  font-size: 16px;
+  background: linear-gradient(135deg, #1976d2, #0d47a1);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.save-btn:hover {
+  background: linear-gradient(135deg, #0d47a1, #093170);
+}
+
+/* 📱 Mobile */
+@media (max-width: 768px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .full-width {
+    grid-column: span 1;
+  }
+}

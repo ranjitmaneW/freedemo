@@ -1,0 +1,32 @@
+
+
+
+.sidebar {
+  width: 220px;
+  background: #2f2f2f;
+  min-height: calc(100vh - 60px);
+}
+
+
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar li {
+  padding: 14px 20px;
+}
+
+.sidebar a {
+  color: #fff;
+  text-decoration: none;
+  display: block;
+  border-radius: 4px;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+  background: #444;
+}

@@ -1,0 +1,24 @@
+h2 {
+  text-align: center;
+  margin: 40px 0;
+  color: #0d47a1;
+}
+
+.contact-box {
+  max-width: 400px;
+  margin: auto;
+  background: white;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+button {
+  margin-top: 20px;
+  background: #ff9800;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+}

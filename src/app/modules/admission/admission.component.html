@@ -1,0 +1,63 @@
+<div class="admission-wrapper">
+  <div class="admission-card">
+    <h3>Admission</h3>
+
+    <div class="form-grid">
+
+      <div class="form-group">
+        <label>Lead ID</label>
+        <input
+          type="text"
+          [(ngModel)]="admissionForm.leadId"
+          name="leadId"
+          placeholder="LEAD-INQ-123"
+        />
+      </div>
+
+      <div class="form-group">
+        <label>Student Name</label>
+        <input
+          type="text"
+          [(ngModel)]="admissionForm.name"
+          name="name"
+          placeholder="Enter student name"
+        />
+      </div>
+
+      <div class="form-group">
+        <label>Course</label>
+        <input
+          type="text"
+          [(ngModel)]="admissionForm.course"
+          name="course"
+          placeholder="Enter course name"
+        />
+      </div>
+
+      <div class="form-group">
+        <label>Final Fees</label>
+        <input
+          type="number"
+          [(ngModel)]="admissionForm.finalFees"
+          name="finalFees"
+          placeholder="50000"
+        />
+      </div>
+
+      <!-- ✅ CHECKBOX FIX -->
+      <div class="form-group checkbox-group full-width">
+        <label class="checkbox-label">
+          <input
+            type="checkbox"
+            [(ngModel)]="admissionForm.discountApproved"
+            name="discountApproved"
+          />
+          Discount Approved
+        </label>
+      </div>
+
+    </div>
+
+    <button class="confirm-btn" (click)="admit()">Confirm Admission</button>
+  </div>
+</div>

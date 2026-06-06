@@ -1,0 +1,32 @@
+<div class="profile-wrapper">
+  <div class="profile-card">
+
+    <h3>Student Profile</h3>
+
+    <div class="profile-grid">
+      <div>
+        <label>Name</label>
+        <p>{{ student?.name }}</p>
+      </div>
+
+      <div>
+        <label>Course</label>
+        <p>{{ student?.course }}</p>
+      </div>
+
+      <div>
+        <label>Fees Status</label>
+        <p>
+          Paid: {{ student?.fees.paid }} /
+          {{ student?.fees.total }}
+        </p>
+      </div>
+
+      <div>
+        <label>Placement</label>
+        <p>{{ student?.placement.status }}</p>
+      </div>
+    </div>
+
+  </div>
+</div>

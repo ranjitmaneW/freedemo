@@ -1,0 +1,23 @@
+<h3>Leads</h3>
+
+<table border="1" cellpadding="8">
+  <tr>
+    <th>✔ Lead ID</th>
+    <th>Name</th>
+    <th>Course</th>
+    <th>Score</th>
+  </tr>
+
+  <tr *ngFor="let l of leads">
+    <td style="font-weight:bold; color:#0d47a1;">
+      {{ l.leadId }}
+    </td>
+    <td>{{ l.name }}</td>
+    <td>{{ l.course }}</td>
+    <td>
+      <span style="color:orange; font-weight:bold;">
+        {{ l.score }}
+      </span>
+    </td>
+  </tr>
+</table>
